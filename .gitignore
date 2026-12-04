@@ -1,0 +1,14 @@
+/_render-temp/
+/检查/
+/assets/*
+!/assets/decay_zones.json
+__pycache__/
+*.py[cod]
+*.blend
+*.blend[0-9]*
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.pack
+.env
